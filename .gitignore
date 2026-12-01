@@ -29,10 +29,10 @@ Desktop.ini
 credentials.json
 **/secrets/
 
-# Duplicate Coursera download (identical SHA-256 to tableau_datasets.zip)
+# Giant local datasets / archives (keep on disk only; not needed in backup)
+Course 2/tableau_datasets.zip
 Course 2/Bjuw8ILPTu6jfk8qE7p9SQ_c5233b0eb49144c5ab43aab950fb4cf1_tableau_datasets.zip
-
-# Extracted from Course 2/tableau_datasets.zip — restore locally with:
-#   Expand-Archive "Course 2/tableau_datasets.zip" -DestinationPath "Course 2"
 Course 2/tableau_dataset.csv
 Course 2/tableau_main_2009_to_2018.csv
+Course 2/Jupyter EDA Python/eda_using_basic_data_functions_in_python_dataset1.csv
+Course 2/Jupyter EDA Python/eda_using_basic_data_functions_in_python_dataset2.csv
